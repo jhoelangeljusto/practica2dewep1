@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0e0e3a;
+  color: #eaeaea;
+  min-height: 100vh;
+}
+
+.encabezado {
+  background-color: #0e0e69;
+  padding: 15px 40px;
+}
+
+.barra-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-izquierda {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.titulo-pagina {
+  font-size: 1.3rem;
+  color: #00bfff;
+}
+
+.navegacion {
+  display: flex;
+  gap: 20px;
+}
+
+.navegacion a {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.navegacion a:hover {
+  color: #00bfff;
+}
+
+.usuario-derecha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-cv {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.btn-cv:hover {
+  background-color: #005fcc;
+}
+
+.nombre-usuario {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.foto {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00bfff;
+}
+
+.bloque-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 180px;
+}
+
+.bloque-login {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  width: 320px;
+}
+
+.texto-bienvenida h2 {
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+.texto-bienvenida p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  background-color: #111;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  padding: 8px 10px;
+}
+
+.campo input {
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+  font-size: 0.9rem;
+  margin-left: 8px;
+}
+
+.icono {
+  font-size: 1rem;
+}
+
+.opciones-form {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.opciones-form a {
+  color: #00bfff;
+  text-decoration: none;
+}
+
+.boton-azul {
+  display: block;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 0;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.boton-azul:hover {
+  background-color: #005fcc;
+}
+
+.divisor {
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 0.8rem;
+}
+
+.enlaces-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.enlaces-registro a {
+  color: #00bfff;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
